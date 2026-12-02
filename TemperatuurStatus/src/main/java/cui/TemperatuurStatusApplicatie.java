@@ -10,7 +10,7 @@ public class TemperatuurStatusApplicatie {
 	
 	private Scanner invoer = new Scanner(System.in);
 	
-	public void bepaalTemperatuurStatus()
+	private void bepaalTemperatuurStatus()
 	{
 		String schaal = "Celsius";
 		int temperatuur = voerTemperatuurIn();
@@ -31,7 +31,7 @@ public class TemperatuurStatusApplicatie {
 	
 	private int voerTemperatuurIn()
 	{
-		System.out.printf("Geef de temperatuur (9999 om te stoppen): ");
+		System.out.print("Geef de temperatuur (9999 om te stoppen): ");
 		return invoer.nextInt();
 	}
 	

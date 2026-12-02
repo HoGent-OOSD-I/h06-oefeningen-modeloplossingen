@@ -3,18 +3,22 @@ package cui;
 import java.util.Scanner;
 
 public class TemperatuurStatusBisApplicatie {
+
+	public static void main(String[] args) {
+		new TemperatuurStatusBisApplicatie().bepaalTemperatuurStatus();
+	}
 	
 	private Scanner invoer = new Scanner(System.in);
 
 	private void bepaalTemperatuurStatus()
 	{
-		char schaal; 
+		char schaal = voerSchaalIn();
 		int temperatuur = voerTemperatuurIn();
 		while (temperatuur != 9999) {
-			schaal = voerSchaalIn();
 			String resultaat = geefTemperatuurStatus(temperatuur, schaal);
 			System.out.printf("%d graden %s voelt aan als %s%n%n", temperatuur,
 					schaal == 'C' ? "Celsius" : "Fahrenheit",resultaat);
+			schaal = voerSchaalIn();
 			temperatuur = voerTemperatuurIn();
 		}
 	}
@@ -49,17 +53,4 @@ public class TemperatuurStatusBisApplicatie {
 
 	}
 
-	/**
-	 * 
-	 * @param args
-	 */
-	public static void main(java.lang.String[] args) {
-		// TODO - implement TemperatuurStatusBisApplicatie.main
-		throw new UnsupportedOperationException();
-	}
-
-	private void temperatuurStatus() {
-		// TODO - implement TemperatuurStatusBisApplicatie.temperatuurStatus
-		throw new UnsupportedOperationException();
-	}
 }
